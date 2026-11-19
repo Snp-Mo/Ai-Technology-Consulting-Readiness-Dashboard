@@ -2,6 +2,8 @@
 
 **Status:** In Progress — Final Polish and Consulting Report Milestone
 
+**Live Dashboard:** [https://ai-consulting-readiness-dashboard-mohamedali.vercel.app](https://ai-consulting-readiness-dashboard-mohamedali.vercel.app)
+
 > **Goal:** Evaluate how prepared organizations are for AI adoption by combining public research, structured scoring, risk analysis, and consulting-style recommendations.
 
 ## Project Description
